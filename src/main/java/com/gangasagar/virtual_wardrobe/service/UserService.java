@@ -11,6 +11,7 @@ import com.gangasagar.virtual_wardrobe.entity.User;
 import com.gangasagar.virtual_wardrobe.exception.InvalidCredentialsException;
 import com.gangasagar.virtual_wardrobe.exception.ResourceAlreadyExistsException;
 import com.gangasagar.virtual_wardrobe.repository.UserRepository;
+import com.gangasagar.virtual_wardrobe.security.JwtService;
 
 import lombok.RequiredArgsConstructor;
 
@@ -21,6 +22,8 @@ public class UserService {
     private final UserRepository userRepository;
 
     private final PasswordEncoder passwordEncoder;
+
+    private final JwtService jwtService;
 
     public UserResponse registerUser(UserRegistrationRequest request) {
 
@@ -61,10 +64,19 @@ public class UserService {
             throw new InvalidCredentialsException("Invalid email or password.");
         }
 
+        String token = jwtService.generateToken(user.getEmail());
+
+        String username = jwtService.extractUsername(token);
+
+        // System.out.println(username);
+
+        System.out.println(jwtService.isTokenValid(token, user.getEmail()));
+        
         return new LoginResponse(
-                "Login successful.",
-                user.getFirstName(),
-                user.getEmail()
+            "Login Successful",
+            user.getFirstName(),
+            user.getEmail(),
+            token
         );
     }
 
