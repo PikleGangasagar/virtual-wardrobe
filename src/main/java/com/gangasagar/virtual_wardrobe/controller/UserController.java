@@ -8,7 +8,7 @@ import com.gangasagar.virtual_wardrobe.service.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 
-import org.springframework.http.ResponseEntity;
+
 import org.springframework.web.bind.annotation.*;
 
 @RestController
@@ -30,6 +30,10 @@ public class UserController {
         return userService.loginUser(request);
     }
 
+    @GetMapping("/test")
+    public String test() {
+        return "JWT Authentication Successful!";
+    }
 
 
 }
