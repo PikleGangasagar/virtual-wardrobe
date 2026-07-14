@@ -1,6 +1,4 @@
 package com.gangasagar.virtual_wardrobe.service;
-
-import java.lang.foreign.Linker.Option;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
@@ -173,6 +171,6 @@ public class CategoryService {
         Category deletedCategory = categoryRepository.save(category);
 
         return mapToResponse(deletedCategory);
-    }
+        }
 
 }

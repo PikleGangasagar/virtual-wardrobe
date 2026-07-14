@@ -12,13 +12,13 @@ public class ClothingItemMapper {
 
         ClothingItemResponse response = new ClothingItemResponse();
 
-        response.setClothingId(clothingItem.getClothingId());
-        response.setName(clothingItem.getName());
-        response.setCategory(clothingItem.getCategory());
-        response.setColor(clothingItem.getColor());
-        response.setBrand(clothingItem.getBrand());
-        response.setSeason(clothingItem.getSeason());
-        response.setImageUrl(clothingItem.getImageUrl());
+        // response.setClothingId(clothingItem.getClothingId());
+        // response.setName(clothingItem.getName());
+        // response.setCategory(clothingItem.getCategory());
+        // response.setColor(clothingItem.getColor());
+        // response.setBrand(clothingItem.getBrand());
+        // response.setSeason(clothingItem.getSeason());
+        // response.setImageUrl(clothingItem.getImageUrl());
 
         return response;
     }
