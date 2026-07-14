@@ -56,4 +56,7 @@ public class User {
     // @OneToMany(mappedBy = "user")
     // private List<Outfit> outfits;
     
+    @OneToMany(mappedBy = "user", fetch = FetchType.LAZY)
+    private List<Category> categories;
+
 }
