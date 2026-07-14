@@ -35,11 +35,11 @@ public class ClothingItemService {
 
         clothingItem.setUser(user);
         clothingItem.setName(request.getName());
-        clothingItem.setCategory(request.getCategory());
-        clothingItem.setColor(request.getColor());
-        clothingItem.setBrand(request.getBrand());
-        clothingItem.setSeason(request.getSeason());
-        clothingItem.setImageUrl(request.getImageUrl());
+        // clothingItem.setCategory(request.getCategory());
+        // clothingItem.setColor(request.getColor());
+        // clothingItem.setBrand(request.getBrand());
+        // clothingItem.setSeason(request.getSeason());
+        // clothingItem.setImageUrl(request.getImageUrl());
 
         ClothingItem savedItem = clothingItemRepository.save(clothingItem);
 
